@@ -1,0 +1,10 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["GMB5N65CHT.com.app.hydro.york"],
+        "components": [{ "/": "/hydro/g/*", "comment": "Gefäße per NFC" }]
+      }
+    ]
+  }
+}
